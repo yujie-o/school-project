@@ -1,3 +1,4 @@
 -e "apples\nbananas\ncherries" 
 "dragon fruits" 
 "figs"   # add another line to fruits.txt
+"grapes" 
